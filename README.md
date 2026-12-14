@@ -25,6 +25,10 @@ Jika repositori sudah memiliki situs, simpan aplikasi ini di subfolder seperti u
 
 Pilih **Tambah usulan** atau **Impor data**. Isi tab Usulan mulai baris 2. Gunakan tahun 2027, jenis AO atau AI, kategori sesuai tab Panduan, prioritas P1 sampai P3, volume positif dan harga satuan dalam rupiah bulat. PRK boleh kosong. Isi nol untuk biaya yang tidak berlaku.
 
+Logo Jarkons tertanam langsung di index.html. Di Excel pilih Jenis di B, Kategori di C, dan Kode AO di D. Pilih ulang kategori setelah mengganti jenis. Daftar pilihan bergantung pada jenis di Excel. Aplikasi juga memeriksa pasangan ini saat impor.
+
+Isi tab Harga Satuan lebih dahulu dengan ID unik seperti H001, uraian, satuan, harga MDU, ACC dan jasa. Masukkan ID itu di kolom M pada tab Usulan. Beberapa usulan dapat menggunakan ID yang sama. Satuan harus cocok. Urutan baris bebas. Untuk Google Sheets gunakan tautan biasa ke tab Usulan dengan tab Harga Satuan di dokumen yang sama. Gunakan berkas XLSX lengkap jika akses online dibatasi. Format CSV menggunakan satu tabel dengan tiga kolom harga langsung.
+
 Untuk AO, salin kode dari tab Katalog AO ke kolom Kode AO. Kode menentukan subkategori dan item. Untuk AI, kosongkan kolom Kode AO. Usulan lama tanpa kode tetap dapat dilihat. Gunakan Edit untuk melengkapi rincian sebelum mengimpor ulang hasil ekspor.
 
 Untuk Google Sheets, tempel tautan tab yang dapat dibaca tanpa login. Gunakan impor file untuk data internal. Jangan membuka akses publik ke dokumen internal demi fitur ini. Periksa pratinjau, perbaiki baris bermasalah, lalu pilih **Tambahkan usulan**. Baris identik dilewati. Jika pekerjaan yang sama berubah, gunakan Edit. Impor tidak memperbarui sumber atau menyinkronkan data otomatis.
