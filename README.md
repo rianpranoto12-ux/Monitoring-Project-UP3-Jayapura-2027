@@ -17,13 +17,15 @@ Jika repositori sudah memiliki situs, simpan aplikasi ini di subfolder seperti u
 ## Isi paket
 
 - **index.html** memuat antarmuka, CSS, JavaScript dan template bawaan. Bisa dibuka langsung tanpa instalasi, server aplikasi atau proses build.
-- **Template-Usulan-2027.xlsx** berisi tab Usulan dan Panduan untuk 15 pilihan kategori AO dan AI.
+- **Template-Usulan-2027.xlsx** berisi tab Usulan dan Panduan untuk 6 kategori AO dan 8 pilihan AI, serta tab Katalog AO berisi 53 pilihan pekerjaan.
 - **Template-Usulan-2027.csv** berisi judul kolom dengan pemisah titik koma dan pengodean UTF-8.
 - **.nojekyll** menandai situs statis. **.gitignore** membantu mengecualikan hasil ekspor saat menggunakan Git. Periksa sendiri setiap file yang diunggah melalui web.
 
 ## Pengisian dan impor
 
 Pilih **Tambah usulan** atau **Impor data**. Isi tab Usulan mulai baris 2. Gunakan tahun 2027, jenis AO atau AI, kategori sesuai tab Panduan, prioritas P1 sampai P3, volume positif dan harga satuan dalam rupiah bulat. PRK boleh kosong. Isi nol untuk biaya yang tidak berlaku.
+
+Untuk AO, salin kode dari tab Katalog AO ke kolom Kode AO. Kode menentukan subkategori dan item. Untuk AI, kosongkan kolom Kode AO. Usulan lama tanpa kode tetap dapat dilihat. Gunakan Edit untuk melengkapi rincian sebelum mengimpor ulang hasil ekspor.
 
 Untuk Google Sheets, tempel tautan tab yang dapat dibaca tanpa login. Gunakan impor file untuk data internal. Jangan membuka akses publik ke dokumen internal demi fitur ini. Periksa pratinjau, perbaiki baris bermasalah, lalu pilih **Tambahkan usulan**. Baris identik dilewati. Jika pekerjaan yang sama berubah, gunakan Edit. Impor tidak memperbarui sumber atau menyinkronkan data otomatis.
 
